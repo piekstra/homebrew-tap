@@ -2,18 +2,18 @@ class Twapp < Formula
   desc "A structured terminal companion for Claude and Codex coding sessions"
   homepage "https://github.com/piekstra/twapp"
   license "MIT"
-  version "0.6.209"
+  version "0.6.233"
 
   depends_on :macos
 
   on_arm do
-    url "https://github.com/piekstra/twapp/releases/download/v0.6.209/twapp-macos-aarch64.tar.gz"
-    sha256 "06816d8c41d8750147dac215558448062f5e8560ec8b95ba0aa1c7da0ab860bf"
+    url "https://github.com/piekstra/twapp/releases/download/v0.6.233/twapp-macos-aarch64.tar.gz"
+    sha256 "48977d653ff53d312289c4fd0f168853a836cc470a0dc700f90bb0bacee0b7c2"
   end
 
   on_intel do
-    url "https://github.com/piekstra/twapp/releases/download/v0.6.209/twapp-macos-x86_64.tar.gz"
-    sha256 "833e70bc86891901f9367094db611d5f116c8e7745c8fe13624032f93a201743"
+    url "https://github.com/piekstra/twapp/releases/download/v0.6.233/twapp-macos-x86_64.tar.gz"
+    sha256 "36558ce64aee3d9c3ffc35b7abe3fcce42d6bae285869b8300df20c1fa242e9c"
   end
 
   # Homebrew strips single top-level directories from tarballs,
